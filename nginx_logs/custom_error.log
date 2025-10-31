@@ -1,0 +1,1 @@
+2025/10/31 11:18:12 [error] 18#18: *21 upstream timed out (110: Connection timed out) while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.2:3000/", host: "localhost:8080"
